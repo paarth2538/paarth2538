@@ -67,14 +67,16 @@ I am an aspiring **B.Tech Computer Science Engineering** student at *Amity Unive
 
 ---
 
-## 📊 Live Activity & Analytics
+## 📊 Live Activity & Analytics ⚡
+*Note: Cards use automated cache-busting to bypass GitHub image freezing.*
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=paarth2538&theme=github-compact&bg_color=0D1117&color=00FFCC&line=00FFCC&point=FFFFFF" alt="Paarth's Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=paarth2538&theme=github-compact&bg_color=0D1117&color=00FFCC&line=00FFCC&point=FFFFFF&cache_seconds=1800" alt="Paarth's Activity Graph" />
 </p>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=paarth2538&show_icons=true&theme=dark" alt="Paarth's GitHub Stats" />
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=paarth2538&theme=dark" alt="Paarth's GitHub Streak" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=paarth2538&show_icons=true&theme=dark&cache_seconds=1800" alt="Paarth's GitHub Stats" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=paarth2538&theme=dark&cache_seconds=1800" alt="Paarth's GitHub Streak" />
 </p>
 
 ---
