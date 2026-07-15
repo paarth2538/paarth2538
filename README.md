@@ -1,19 +1,23 @@
-# Hi there, I'm Paarth Tangar! 👋 
+# Hi there, I'm Paarth! 👋 
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=39FF14&center=true&vCenter=true&width=500&lines=B.Tech+CSE+Student;Web+Developer;Competitive+Programmer;Problem+Solver" alt="Typing SVG" />
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&label=Profile%20Views&color=0e76a8&style=flat-square" alt="Views" />
+</p>
+
 ---
 
 ## 💫 About Me
-I am a passionate **B.Tech Computer Science Engineering** student at *Amity University Rajasthan* (Class of 2029). I thrive on solving complex algorithmic challenges, building responsive and beautiful web applications, and constantly expanding my technical horizon[cite: 1].
+I am a passionate **B.Tech Computer Science Engineering** student at *Amity University Rajasthan* (Class of 2029). I thrive on solving complex algorithmic challenges, building responsive and beautiful web applications, and constantly expanding my technical horizon.
 
 * 🔭 **Currently working on:** Enhancing my DSA skills and deep-diving into Full-Stack Web Development[cite: 1].
 * ⚡ **Passion:** Competitive Programming & Software Development[cite: 1].
 * 🚀 **Active Member:** IEEE Student Branch Technical Team & National Cadet Corps (NCC)[cite: 1].
-* 📫 **How to reach me:** [paarthtangar@gmail.com](mailto:paarthtangar@gmail.com) *<!-- Replace with your actual email if desired -->*
+* 📫 **How to reach me:** [paarthtangar@gmail.com](mailto:paarthtangar@gmail.com)
 
 ---
 
@@ -21,16 +25,16 @@ I am a passionate **B.Tech Computer Science Engineering** student at *Amity Univ
 
 ### 💻 Languages & Databases
 <p align="left">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />[cite: 1]
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />[cite: 1]
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />[cite: 1]
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,python,mysql&theme=dark" alt="Languages" />[cite: 1]
+  </a>
 </p>
 
 ### 🌐 Frontend Development & Tools
 <p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />[cite: 1]
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />[cite: 1]
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />[cite: 1]
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,git&theme=dark" alt="Frontend and Tools" />[cite: 1]
+  </a>
 </p>
 
 ---
@@ -62,7 +66,10 @@ I actively sharpen my problem-solving skills on **Codeforces**[cite: 1].
 
 ---
 
-## 📊 GitHub & Coding Stats
+## 📊 Performance & Activity
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-GITHUB-USERNAME&theme=github-compact" alt="Activity Graph" />
+</p>
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=radical" alt="GitHub Stats" />
@@ -78,19 +85,6 @@ I actively sharpen my problem-solving skills on **Codeforces**[cite: 1].
   </a>
 </p>
 
-<p align="center">⭐️ From India with love 🇮🇳</p>
-
-<!--
-**paarth2538/paarth2538** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/type=waving&color=auto&height=120&section=footer" width="100%" alt="footer" />
+</p>
