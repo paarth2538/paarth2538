@@ -12,7 +12,7 @@
 ---
 
 ## 💫 About Me
-I am an aspiring **B.Tech Computer Science Engineering** student at *Amity University Rajasthan*. I specialize in solving algorithmic problems, writing clean C++ code, and designing smooth, responsive web applications[cite: 1].
+I am an aspiring **B.Tech Computer Science Engineering** student at *Amity University Rajasthan*[cite: 1]. I specialize in solving algorithmic problems, writing clean C++ code, and designing smooth, responsive web applications[cite: 1].
 
 * 🔭 **Current Focus (2026):** Deepening my knowledge in Data Structures & Algorithms (DSA) and building advanced web systems[cite: 1].
 * ⚡ **Core Passion:** High-performance competitive programming and clean UI/UX[cite: 1].
@@ -39,12 +39,13 @@ I am an aspiring **B.Tech Computer Science Engineering** student at *Amity Unive
 
 ---
 
-## 🏆 Competitive Programming & Metrics
-I regularly practice algorithmic problem-solving to optimize time and space complexity[cite: 1].
-
+## 🏆 Coding Platforms & Profiles
 <p align="left">
   <a href="https://codeforces.com/profile/dumbcoder7" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-dumbcoder7-FF7043?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Profile" />[cite: 1]
+    <img src="https://img.shields.io/badge/Codeforces-FF7043?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />[cite: 1]
+  </a>
+  <a href="https://leetcode.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
 </p>
 
